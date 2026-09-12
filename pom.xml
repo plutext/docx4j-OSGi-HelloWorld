@@ -66,7 +66,7 @@
 		<dependency>
 			<groupId>org.docx4j</groupId>
 			<artifactId>docx4j-core</artifactId>
-			<version>8.2.1</version>
+			<version>11.5.14</version>
 		</dependency>
         
         <!-- specify the JAXB implementation you want to use here.  For ServiceMix 7.0.1, use docx4j-JAXB-ReferenceImpl -->
